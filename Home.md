@@ -30,7 +30,42 @@ https://user-images.githubusercontent.com/105867034/200125085-42fada8c-b5bf-4e08
 #### (Game Object Overall Structure)
 ![image](https://user-images.githubusercontent.com/105867034/200125267-bd6c5934-46b5-4993-a600-a62ba9fe43ab.png)
 - Player Control                 
-![image](https://user-images.githubusercontent.com/105867034/200125684-7bd07c4c-b5a2-43e2-8fbc-816ce71ff12e.png)
+`control(Clock, camera, controls, keys)
+	{
+		const axis = new THREE.Vector3(0,0,1);
+		const speed = 0.4;
+		const rotSpeed = 0.05;
+		var Obj3d =  this.objectArray[0];
+
+		// Update camera target & position
+		controls.target = Obj3d.position;
+		camera.position.x = Obj3d.position.x - PLAYER_INIT_X + CAMERA_INIT_X;
+		camera.position.y = Obj3d.position.y - PLAYER_INIT_Y + CAMERA_INIT_Y;
+		camera.position.z = Obj3d.position.z - PLAYER_INIT_Z + CAMERA_INIT_Z;
+
+		// Animation
+		if(keys.size != 0)
+			this.mixerArray[0].update(Clock.getDelta());
+	
+		var key = null;
+		for(key of keys){
+			// Forward
+			if(key == 'w'){
+				Obj3d.translateY(-speed);
+			}
+			// Back
+			if(key == 's'){
+				Obj3d.translateY(speed);
+			}
+			// Left Rotation
+			if(key == 'a'){
+				Obj3d.rotateOnAxis(axis,rotSpeed);
+			}
+			// Right Rotation
+			if(key =='d'){
+				Obj3d.rotateOnAxis(axis,-rotSpeed);
+			}
+		}`
  
 #### (Interaction when Finding Treasure)
 ![image](https://user-images.githubusercontent.com/105867034/200125401-608cd673-6902-49f9-9b02-449bb8c1e6e4.png)
