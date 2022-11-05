@@ -30,7 +30,10 @@ https://user-images.githubusercontent.com/105867034/200125085-42fada8c-b5bf-4e08
 #### (Game Object Overall Structure)
 ![image](https://user-images.githubusercontent.com/105867034/200125267-bd6c5934-46b5-4993-a600-a62ba9fe43ab.png)
 - Player Control        
-`const axis = new THREE.Vector3(0,0,1);
+
+`control(Clock, camera, controls, keys)
+	{
+		const axis = new THREE.Vector3(0,0,1);
 		const speed = 0.4;
 		const rotSpeed = 0.05;
 		var Obj3d =  this.objectArray[0];
@@ -63,7 +66,22 @@ https://user-images.githubusercontent.com/105867034/200125085-42fada8c-b5bf-4e08
 			if(key =='d'){
 				Obj3d.rotateOnAxis(axis,-rotSpeed);
 			}
-		}`
+		}
+
+		// Map Border
+		if(Obj3d.position.x < -45){
+			Obj3d.position.x = -45;
+		}
+		if(Obj3d.position.x > 130){
+			Obj3d.position.x = 130;
+		}
+		if(Obj3d.position.z < -50){
+			Obj3d.position.z = -50;
+		}
+		if(Obj3d.position.z > 135){
+			Obj3d.position.z = 135;
+		}
+	}`
  
 #### (Interaction when Finding Treasure)
 ![image](https://user-images.githubusercontent.com/105867034/200125401-608cd673-6902-49f9-9b02-449bb8c1e6e4.png)
