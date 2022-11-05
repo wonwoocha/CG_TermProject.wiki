@@ -14,14 +14,14 @@ Wake Up!
          If she collect all 5 treasures, she might came out into reality.
 
 ### [Key Features]
-- 3rd Person manipulation(1): Character and Camera move at the same time (Camera follows character's movement)
-- 3rd Person manipulation(2): Character animation effect (GLTF animation)
-- 3rd Person manipulation(3): Can control keyboard values simultaneously -> Smooth character movement                   
+- **3rd Person manipulation(1):** Character and Camera move at the same time (Camera follows character's movement)
+- **3rd Person manipulation(2):** Character animation effect (GLTF animation)
+- **3rd Person manipulation(3):** Can control keyboard values simultaneously -> Smooth character movement                   
                               (ex. 'w','a' key entered at the same time -> (left turn + move ahead))
-- Interaction 1(found treasure): Change camera position, treasure location, light location/intensity, and background color
-- Collision detection 1(confront enemy): Back to the start position
-- Collision detection 2: Block character not to escape from the map
-- Shadow effect: 'shadowMap' effect which make object shadow more smoother
+- **Interaction 1(found treasure):** Change camera position, treasure location, light location/intensity, and background color
+- **Collision detection 1(confront enemy):** Back to the start position
+- **Collision detection 2:** Block character not to escape from the map
+- **Shadow effect:** 'shadowMap' effect which make object shadow more smoother
 
 ### [Implementation Details]
 - Implementation Video               
