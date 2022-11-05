@@ -31,14 +31,9 @@ https://user-images.githubusercontent.com/105867034/200125085-42fada8c-b5bf-4e08
 ![image](https://user-images.githubusercontent.com/105867034/200125267-bd6c5934-46b5-4993-a600-a62ba9fe43ab.png)
 - Player Control        
 
-`/**
-	 * 
-	 * @param {ThreeJsColock} Clock 
-	 * @param {ThreeJsCamera} camera 
-	 * @param {ThreeJsOrbitControls} controls 
-	 * @param {Set} keys
-	 */
-	control(Clock, camera, controls, keys)
+`
+
+control(Clock, camera, controls, keys)
 	{
 		const axis = new THREE.Vector3(0,0,1);
 		const speed = 0.4;
