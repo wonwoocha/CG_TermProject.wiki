@@ -33,7 +33,7 @@ https://user-images.githubusercontent.com/105867034/200125085-42fada8c-b5bf-4e08
 
 `
 
-control(Clock, camera, controls, keys)
+function control(Clock, camera, controls, keys)
 	{
 		const axis = new THREE.Vector3(0,0,1);
 		const speed = 0.4;
