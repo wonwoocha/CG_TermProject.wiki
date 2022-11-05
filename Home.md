@@ -9,8 +9,8 @@ Wake Up!
 * 차원우 //
 
 ### [Brief Description]
-- Third person perspective 'Treasure Hunt Game'
-- Story: There is a dreaming girl who wants to wake up from her dream.             
+- Third person perspective **'Treasure Hunt Game'**
+- **Story:** There is a dreaming girl who wants to wake up from her dream.             
          If she collect all 5 treasures, she might came out into reality.
 
 ### [Key Features]
