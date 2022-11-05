@@ -68,6 +68,30 @@ https://user-images.githubusercontent.com/105867034/200125085-42fada8c-b5bf-4e08
  
 #### (Interaction when Finding Treasure)
 ![image](https://user-images.githubusercontent.com/105867034/200125401-608cd673-6902-49f9-9b02-449bb8c1e6e4.png)
+`// Collision detection
+			PlayerObj.checkCollision(TreasureObj, 15, (object, objectNum)=>{	
+				
+				//object animation
+				if(object.position.y < 20){
+					TreasureObj.changeColor(0, [1, 1, 0]);
+					object.position.y += 0.1;
+					camera.position.x = object.position.x + 30;
+					camera.position.z = object.position.z + 30;
+					camera.position.y = 70;
+				}
+				else if(object.position.y == 20 || object.position.y > 20){
+					found += 1;
+
+					camera.position.x = object.position.x + 30;
+					camera.position.z = object.position.z + 30;
+					camera.position.y = 70;
+					TreasureObj.changePosition(objectNum, [500,0,500]);
+					
+					dirLight.position.set(120, positionArray[found], 120);
+					dirLight.intensity = intensityArray[found];
+					scene.background = new THREE.Color(bgColorArray[found]);
+				}
+			});`
 
 #### (Collision detection)
 - Go to start location when player meets enemy                   
