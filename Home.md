@@ -2,11 +2,11 @@ Welcome to the ComputerGraphics_TermProject wiki!
 ### [Title]
 Wake Up!
 ### [Team Members Information]
-(이메일 작성)
-* 김부경 //
-* 김원종 //
-* 이종은 //
-* 차원우 //
+
+* 김부경 // kbg010705@naver.com
+* 김원종 // kwjyyo@hanmail.net
+* 이종은 // jjoki1258@naver.com
+* 차원우 // wonwooch4@gmail.com
 
 ### [Brief Description]
 - Third person perspective **'Treasure Hunt Game'**
