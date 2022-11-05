@@ -30,68 +30,10 @@ https://user-images.githubusercontent.com/105867034/200125085-42fada8c-b5bf-4e08
 #### (Game Object Overall Structure)
 ![image](https://user-images.githubusercontent.com/105867034/200125267-bd6c5934-46b5-4993-a600-a62ba9fe43ab.png)
 - Player Control        
-`control(Clock, camera, controls, keys)`
-`const axis = new THREE.Vector3(0,0,1);
-		const speed = 0.4;
-		const rotSpeed = 0.05;
-		var Obj3d =  this.objectArray[0];
+![image](https://user-images.githubusercontent.com/105867034/200127041-55357a33-c58d-4d88-b2fe-2c9bdd4d918f.png)
 
-		// Update camera target & position
-		controls.target = Obj3d.position;
-		camera.position.x = Obj3d.position.x - PLAYER_INIT_X + CAMERA_INIT_X;
-		camera.position.y = Obj3d.position.y - PLAYER_INIT_Y + CAMERA_INIT_Y;
-		camera.position.z = Obj3d.position.z - PLAYER_INIT_Z + CAMERA_INIT_Z;
-
-		// Animation
-		if(keys.size != 0)
-			this.mixerArray[0].update(Clock.getDelta());
-	
-		var key = null;
-		for(key of keys){
-			// Forward
-			if(key == 'w'){
-				Obj3d.translateY(-speed);
-			}
-			// Back
-			if(key == 's'){
-				Obj3d.translateY(speed);
-			}
-			// Left Rotation
-			if(key == 'a'){
-				Obj3d.rotateOnAxis(axis,rotSpeed);
-			}
-			// Right Rotation
-			if(key =='d'){
-				Obj3d.rotateOnAxis(axis,-rotSpeed);
-			}
-		}`
- 
 #### (Interaction when Finding Treasure)
-![image](https://user-images.githubusercontent.com/105867034/200125401-608cd673-6902-49f9-9b02-449bb8c1e6e4.png)
-`// Collision detection
-			PlayerObj.checkCollision(TreasureObj, 15, (object, objectNum)=>{	
-				
-				//object animation
-				if(object.position.y < 20){
-					TreasureObj.changeColor(0, [1, 1, 0]);
-					object.position.y += 0.1;
-					camera.position.x = object.position.x + 30;
-					camera.position.z = object.position.z + 30;
-					camera.position.y = 70;
-				}
-				else if(object.position.y == 20 || object.position.y > 20){
-					found += 1;
-
-					camera.position.x = object.position.x + 30;
-					camera.position.z = object.position.z + 30;
-					camera.position.y = 70;
-					TreasureObj.changePosition(objectNum, [500,0,500]);
-					
-					dirLight.position.set(120, positionArray[found], 120);
-					dirLight.intensity = intensityArray[found];
-					scene.background = new THREE.Color(bgColorArray[found]);
-				}
-			});`
+![image](https://user-images.githubusercontent.com/105867034/200127077-0d9d3808-dc82-41d2-b763-ac032bd85d36.png)
 
 #### (Collision detection)
 - Go to start location when player meets enemy                   
