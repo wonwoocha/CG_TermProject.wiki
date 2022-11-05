@@ -39,11 +39,11 @@ https://user-images.githubusercontent.com/105867034/200125085-42fada8c-b5bf-4e08
 - Go to start location when player meets enemy                   
 ![image](https://user-images.githubusercontent.com/105867034/200125528-4820e2bc-9e93-4b98-a29b-8b052c60e155.png)
 - Block player not to get out of the map                   
-![image](https://user-images.githubusercontent.com/105867034/200125573-de82a667-45a2-458d-89a7-4e59da92bb42.png)
+![image](https://user-images.githubusercontent.com/105867034/200127144-06dafcac-8317-4bee-ab69-7b9c2f428822.png)
 
 #### (Shadow Effect)
 - Smooth shadow setting => 'shadowMap'                  
-![image](https://user-images.githubusercontent.com/105867034/200125816-4f6c3b58-6f96-48b8-87ae-9e71595db93b.png)
+![image](https://user-images.githubusercontent.com/105867034/200127182-f65c83b3-09ef-4f7e-8a0e-518adf728990.png)
 - Light source and shadow setting                    
 ![image](https://user-images.githubusercontent.com/105867034/200125838-f1c5889f-c667-4e18-b5df-7b8eda93de03.png)
  
